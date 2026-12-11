@@ -1,0 +1,170 @@
+{
+  "cartridge_name": "公开演示 · 办公室英语练习",
+  "version": "1.0",
+  "days": [
+    {
+      "day": 1,
+      "track": "team_sync",
+      "title": "团队进度更新",
+      "cards": [
+        {
+          "simple": "Here’s a quick update.",
+          "native": "Let me give you a quick rundown of where things stand.",
+          "cn": "我简单说一下目前的进展。"
+        },
+        {
+          "simple": "I need one more day.",
+          "native": "I could use another day to check the final details.",
+          "cn": "我需要多一天核对最后的细节。"
+        },
+        {
+          "simple": "I’ll share the draft tomorrow.",
+          "native": "I’ll send around a draft tomorrow so everyone can review it.",
+          "cn": "我明天发一版草稿，方便大家一起看。"
+        }
+      ],
+      "recon": {
+        "platform": "demo",
+        "query": "Alex: Are we on track? Sam: Yes. I’ll share the first draft tomorrow and follow up on Friday.",
+        "task_desc": "读这段虚构对话，再选一句实用表达或自己记录。",
+        "preset_words": [
+          "quick rundown",
+          "on track",
+          "follow up"
+        ]
+      },
+      "boss": {
+        "name": "一位询问项目状态的队友",
+        "metric_name": "任务进度",
+        "initial_metric": "0%",
+        "prompt": "扮演一位询问项目状态的队友。这是一次虚构的职场英语角色扮演。请用简洁的英语，一次问一个问题。练习目标：说明已完成事项、时间安排和下一步。不要使用真实公司信息。三轮后给出两条简短的英语反馈。",
+        "teleprompter": [
+          "Here’s a quick update.",
+          "I need one more day.",
+          "I’ll share the draft tomorrow."
+        ],
+        "twist": {
+          "trigger": "对方问：如果必须今天交怎么办？",
+          "rescue_line": "I can send a rough draft today and the checked version tomorrow."
+        },
+        "max_reward": 3000
+      }
+    },
+    {
+      "day": 2,
+      "track": "planning",
+      "title": "确认会议议程",
+      "cards": [
+        {
+          "simple": "What should we cover first?",
+          "native": "What would you like to put at the top of the agenda?",
+          "cn": "你想先讨论哪一项？"
+        },
+        {
+          "simple": "Can we keep it to 20 minutes?",
+          "native": "Would a 20-minute slot work for everyone?",
+          "cn": "大家能安排 20 分钟吗？"
+        },
+        {
+          "simple": "I’ll send a short recap.",
+          "native": "I’ll share a quick recap with decisions and next steps.",
+          "cn": "我会发一份简短总结，写清决定和下一步。"
+        }
+      ],
+      "recon": {
+        "platform": "demo",
+        "query": "Alex: What should we cover first? Sam: Let’s start with the agenda and end with clear next steps.",
+        "task_desc": "读这段虚构对话，再选一句实用表达或自己记录。",
+        "preset_words": [
+          "agenda",
+          "time slot",
+          "next steps"
+        ]
+      },
+      "boss": {
+        "name": "一位一起安排会议的同事",
+        "metric_name": "任务进度",
+        "initial_metric": "0%",
+        "prompt": "扮演一位一起安排会议的同事。这是一次虚构的职场英语角色扮演。请用简洁的英语，一次问一个问题。练习目标：敲定会议重点、时间和跟进方式。不要使用真实公司信息。三轮后给出两条简短的英语反馈。",
+        "teleprompter": [
+          "What should we cover first?",
+          "Can we keep it to 20 minutes?",
+          "I’ll send a short recap."
+        ],
+        "twist": {
+          "trigger": "对方想再加一个很大的话题。",
+          "rescue_line": "Could we start with the first two items and save that topic for a separate meeting?"
+        },
+        "max_reward": 3000
+      }
+    },
+    {
+      "day": 3,
+      "track": "feedback",
+      "title": "请求和接受反馈",
+      "cards": [
+        {
+          "simple": "Could you take a look?",
+          "native": "Would you mind taking a quick look before I make the final changes?",
+          "cn": "我最后修改前，你能帮忙快速看一下吗？"
+        },
+        {
+          "simple": "Which part should I change?",
+          "native": "Which part would you revise first if time were limited?",
+          "cn": "如果时间有限，你会先改哪一部分？"
+        },
+        {
+          "simple": "That makes sense.",
+          "native": "That makes sense. I’ll make that change and send a revised copy.",
+          "cn": "有道理。我会修改并发一份新版。"
+        }
+      ],
+      "recon": {
+        "platform": "demo",
+        "query": "Alex: Could you take a look at this draft? Sam: Sure. I’d revise the first paragraph to make it clearer.",
+        "task_desc": "读这段虚构对话，再选一句实用表达或自己记录。",
+        "preset_words": [
+          "take a look",
+          "revise",
+          "make it clearer"
+        ]
+      },
+      "boss": {
+        "name": "一位给你写作建议的同事",
+        "metric_name": "任务进度",
+        "initial_metric": "0%",
+        "prompt": "扮演一位给你写作建议的同事。这是一次虚构的职场英语角色扮演。请用简洁的英语，一次问一个问题。练习目标：提出具体的反馈请求并明确你会怎么修改。不要使用真实公司信息。三轮后给出两条简短的英语反馈。",
+        "teleprompter": [
+          "Could you take a look?",
+          "Which part should I change?",
+          "That makes sense."
+        ],
+        "twist": {
+          "trigger": "对方给了你不太确定如何落实的建议。",
+          "rescue_line": "Could you show me one example so I know what to change?"
+        },
+        "max_reward": 3000
+      }
+    }
+  ],
+  "jargon_pool": [
+    {
+      "en": "on the same page",
+      "literal": "在同一页上",
+      "real_meaning": "对目标或具体做法有共同理解",
+      "rarity": "R"
+    },
+    {
+      "en": "circle back",
+      "literal": "绕回来",
+      "real_meaning": "之后再回到这个话题",
+      "rarity": "SR"
+    },
+    {
+      "en": "raise a flag",
+      "literal": "举起旗子",
+      "real_meaning": "提前指出一个风险或疑虑",
+      "rarity": "SSR"
+    }
+  ]
+}
